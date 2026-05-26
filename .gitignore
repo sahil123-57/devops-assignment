@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+.venv/
+
+# Terraform
+assignment2/.terraform/
+assignment2/.terraform.lock.hcl
+assignment2/terraform.tfstate
+assignment2/terraform.tfstate.backup
+assignment2/terraform.tfvars
